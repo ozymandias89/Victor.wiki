@@ -2,10 +2,10 @@
 Mobi is part of Victor Library so you need the respective libraries, especially the folder Biopool in Victor library.
 
 Mobi is a folder that contains three subfolders:
- *APPS: contains file mobi.cc that contain main function
- *Sources: contains Mobi classes and functions
- *Tests: contains Mobi Tests classes
- *Data: contains the output file and/or temporary file
+* APPS: contains file mobi.cc that contain main function
+* Sources: contains Mobi classes and functions
+* Tests: contains Mobi Tests classes
+* Data: contains the output file and/or temporary file
 
 The folders conteins makefile that builds the class within. The makefiles are linked to Victor's global makefiles. After compiling project the exeguible file are located in "/Victor/bin/" with mobi's name.
 
@@ -27,11 +27,27 @@ A help menù will appear that show how to use the program.
 
 Requirement: NMR pdb file.
 Execution: ./mobi pathpdbfile (opzion addition)
-''Option:''	*-o	nomefile for output to personalize the name of the output file, default is “stdout”
-		*-v	set verbose of all object
-		*-m	to load a restricted numbers of models and not all present models in the file
-		*-s	modify value of mobility of average scaled distance
-		*-d	modify value of mobility of standard deviation of scaled distance
-		*-y	modify value of mobility of angle PHI
-		*-x	modify value of mobility of angle PSI
-		*-h	help
+''Option:''
+* -o	nomefile for output to personalize the name of the output file, default is “stdout”
+* -v	set verbose of all object
+* -m	to load a restricted numbers of models and not all present models in the file
+* -s	modify value of mobility of average scaled distance
+* -d	modify value of mobility of standard deviation of scaled distance
+* -y	modify value of mobility of angle PHI
+* -x	modify value of mobility of angle PSI
+* -h	help
+
+
+{| border="1" cellpadding="20" cellspacing="0"
+!Buono
+!Più buono
+|-
+|Arancia
+|Mela
+|-
+|Pane
+|Dolce
+|-
+|Burro
+|Gelato
+|}
