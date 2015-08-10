@@ -28,7 +28,7 @@ A help menù will appear that show how to use the program.
 Requirement: NMR pdb file.
 Execution: ./mobi pathpdbfile (opzion addition)
 ''Option:''
-* -o	nomefile for output to personalize the name of the output file, default is “stdout”
+* -o	namefile for output to personalize the name of the output file, default is “stdout”
 * -v	set verbose of all object
 * -m	to load a restricted numbers of models and not all present models in the file
 * -s	modify value of mobility of average scaled distance
@@ -39,15 +39,23 @@ Execution: ./mobi pathpdbfile (opzion addition)
 
 
 {| border="1" cellpadding="20" cellspacing="0"
-!Buono
-!Più buono
+!Option
+!Value
+!Description
 |-
 |Arancia
 |Mela
 |-
-|Pane
-|Dolce
+|-o
+|-v
+|-m
+|-s
+|-d
+|-y
+|-x
+|-h
 |-
-|Burro
-|Gelato
+|namefile for output to personalize the name of the output file, default is “stdout”
+|set verbose of all object
+|
 |}
