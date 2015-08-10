@@ -1,8 +1,8 @@
-Welcome to the Victor wiki!
-The name of this project is Mobi!
+Welcome to the [http://protein.bio.unipd.it/victor/index.php/Main_Page Victor] wiki!
+The name of this part of library is Mobi!
 
 
-''Index'':
+'''Index''':
 * [[Features]]
 * [[Introduction]]
 * [[Tutorial]]
@@ -19,7 +19,5 @@ Victor is free library, so is Victor Mobi, and is covered by [http://www.gnu.org
 [http://protein.bio.unipd.it/mobi/ Original Mobi project]
 
 The content of this wiki is covered by CC BY-SA license.
-
+----
 [http://creativecommons.org/licenses/by-sa/4.0/]
-
-
