@@ -1,5 +1,21 @@
 Welcome to the Victor wiki!
 
+The name of this project is Mobi!
+
 Documentation is factored as Introduction, Features and Tutorial, to match [http://protein.bio.unipd.it/victor/index.php/Main_Page Official Victor Documentation] style.
 
 This wiki is written using hybrid MediaWiki/MarkDown syntax to be compatibile both with [http://protein.bio.unipd.it/victor/index.php/Main_Page Official Victor Documentation] and GitHub wikies.
+
+This project calculate residues mobility estimation for protein models. Work is based on Victor library. 
+Victor is free library, so is Victor Mobi, and is covered by [http://www.gnu.org/licenses/gpl-3.0.html GNU license].
+
+[http://protein.bio.unipd.it/mobi/help_pages/methods.html Thecnical Specification]
+
+[http://protein.bio.unipd.it/mobi/ Original Mobi project]
+
+The content of this wiki is covered by CC BY-SA license.
+
+''Index'':
+* ciao
+
+
