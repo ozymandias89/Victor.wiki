@@ -2,11 +2,10 @@
 Mobi is part of Victor Library so you need the respective libraries, especially the folder Biopool in Victor library.
 
 Mobi is a folder that contains three subfolders:
-
- * APPS: contains file mobi.cc that contain main function
- * Sources: contains Mobi classes and functions
- * Tests: contains Mobi Tests classes
- * Data: contains the output file and/or temporary file
+ *APPS: contains file mobi.cc that contain main function
+ *Sources: contains Mobi classes and functions
+ *Tests: contains Mobi Tests classes
+ *Data: contains the output file and/or temporary file
 
 The folders conteins makefile that builds the class within. The makefiles are linked to Victor's global makefiles. After compiling project the exeguible file are located in "/Victor/bin/" with mobi's name.
 
