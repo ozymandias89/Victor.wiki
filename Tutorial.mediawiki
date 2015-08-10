@@ -43,14 +43,14 @@ Execution: ./mobi pathpdbfile (opzion addition)
 !Value
 !Description
 |-
-|-o
-|-v
-|-m
-|-s
-|-d
-|-y
-|-x
-|-h
+| '-o'
+| '-v'
+| '-m'
+| '-s'
+| '-d'
+| '-y'
+| '-x'
+| '-h'
 |-
 |namefile for output to personalize the name of the output file, default is “stdout”
 |set verbose of all object
