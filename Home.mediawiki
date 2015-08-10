@@ -4,7 +4,6 @@ The name of this part of library is Mobi!
 
 '''Index''':
 * [[Features]]
-* [[Introduction]]
 * [[Tutorial]]
 
 Documentation match with [http://protein.bio.unipd.it/victor/index.php/Main_Page Official Victor Documentation] style.
