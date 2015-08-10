@@ -16,11 +16,13 @@ The first three metrics are calculated on the TmScore metrics, the second three 
 
 '''Default parameters'''
 Metrics have thresholds to decide if a residue is mobility or not.
-Default paremeters is respectively:
-* '' ''
-* '' ''
-* '' ''
-* '' ''   
+
+Default paremeters is respectively (for mobility):
+* ''everage scale distance  < 0.85 ''
+* ''standard deviation  > 0.09 ''
+* '' angle > 20°'' 
+
+For use the library see the [[Tutorial]]
 
 '''Input:''' 
 Software Mobi load file pdb. The pdb file must be created with NMR technology. Mobi can calculate
