@@ -43,7 +43,7 @@ Execution: ./mobi pathpdbfile (opzion addition)
 !Value
 !Description
 |-
-| '-o'
+| -o
 | filename
 | namefile for output to personalize the name of the output file, default is “stdout”
 |-
@@ -70,6 +70,7 @@ Execution: ./mobi pathpdbfile (opzion addition)
 | -x
 | double
 | modify value of mobility of angle PSI
+|-
 | -h
 | none
 | help
