@@ -1,38 +1,37 @@
-Victor Mobi is based on Victor project so you need the respective libraries, especially the Biopool library.
+==Mobi Library==
+Mobi is part of Victor Library so you need the respective libraries, especially the folder Biopool in Victor library.
 
-Mobi folder contains three subfolders:
+Mobi is a folder that contains three subfolders:
 
-    APPS: contains Mobi main function and compiles in the executable binary
-    Sources: contains Mobi classes and functions
-    Tests: contains Mobi Tests classes
+ * APPS: contains file mobi.cc that contain main function
+ * Sources: contains Mobi classes and functions
+ * Tests: contains Mobi Tests classes
+ * Data: contains the output file and/or temporary file
 
-Each of these folders contains a makefile that builds the classes within. The makefiles are linked to Victor's global makefiles by relative paths so if you want to use them, you must keep Mobi folder in Victor main folder. First you compile Sources, then APPS; however, this Victor forks provides modified Victor global makefiles so when you build Victor, you automatically build also Mobi Sources and APPS. The executable binary Mobi can be found in /bin folder.
+The folders conteins makefile that builds the class within. The makefiles are linked to Victor's global makefiles. After compiling project the exeguible file are located in "/Victor/bin/" with mobi's name.
 
-
-'''Input:''' 
-Software Mobi load file pdb. The pdb file must be created with NMR technology. Mobi can calculate
-amino acids's residue mobility inside protein.
-The software can load the pdb file in its entirety (all models of protein), or in any models. 
-
-Mobi is a Victor directory, inside are located directory APP which include mobi.cc file that 
-include main.
-After compiling the project the exeguible file are located in /Victor/bin/ with mobi's name.
-For execute Mobi launch with no option or with option -h. 
-A help menù will appear that show how to use the program. 
+== Run Mobi ==
+=== Input: ===
+Software Mobi load file pdb with many models of the same protein. The pdb file must be created with NMR technology.
+The software can load the pdb file in its entirety (all models of protein), or in any models.
+=== Output === 
 The output file will locate in directory /Victor/Mobi/data. 
-Remind that the output file must be deleted if you want re execute the program, 
+'''Remind''' that the output file must be deleted if you want rerun the program, 
 if this were not the case, the output file could be added in append to the file.
+The output will be 2 file, the first will be a fasta file with different metrics to estimate the mobility,
+the second will be a pdb file with save model and the last columns changed whith standard deviation misure and the average scaled distance * 100.
+
+'''For execute Mobi launch with no option or with option -h.''' 
+
+A help menù will appear that show how to use the program. 
+
 Requirement: NMR pdb file.
 Execution: ./mobi pathpdbfile (opzion addition)
 Option:	-o	nomefile for output to personalize the name of the output file, default is “stdout”
 		-v	set verbose of all object
 		-m	to load a restricted numbers of models and not all present models in the file
-		-s	modify value of mobility of everage scaled distance
+		-s	modify value of mobility of average scaled distance
 		-d	modify value of mobility of standard deviation of scaled distance
 		-y	modify value of mobility of angle PHI
 		-x	modify value of mobility of angle PSI
 		-h	help
-
-Output: The output will be 2 file, the first will be a fasta file with different metrics to estimate the mobility,
-the second will be a pdb file with save model and the last columns changed whith standard deviation misure and 
-the average scaled distance * 100.
