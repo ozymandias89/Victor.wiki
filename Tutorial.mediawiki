@@ -43,9 +43,6 @@ Execution: ./mobi pathpdbfile (opzion addition)
 !Value
 !Description
 |-
-|Arancia
-|Mela
-|-
 |-o
 |-v
 |-m
