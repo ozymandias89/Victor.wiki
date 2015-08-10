@@ -44,20 +44,33 @@ Execution: ./mobi pathpdbfile (opzion addition)
 !Description
 |-
 | '-o'
-| '-v'
-| '-m'
-| '-s'
-| '-d'
-| '-y'
-| '-x'
-| '-h'
+| filename
+| namefile for output to personalize the name of the output file, default is “stdout”
 |-
-|namefile for output to personalize the name of the output file, default is “stdout”
-|set verbose of all object
-|to load a restricted numbers of models and not all present models in the file
-|modify value of mobility of average scaled distance
-|modify value of mobility of standard deviation of scaled distance
-|modify value of mobility of angle PHI
-|modify value of mobility of angle PSI
-|help
+| -v
+| none
+| set verbose of all object
+|-
+| -m
+| integer
+| to load a restricted numbers of models and not all present models in the file
+|-
+| -s
+| double
+| modify value of mobility of average scaled distance
+|-
+| -d
+| double
+| modify value of mobility of standard deviation of scaled distance
+|-
+| -y
+| double
+| modify value of mobility of angle PHI
+|-
+| -x
+| double
+| modify value of mobility of angle PSI
+| -h
+| none
+| help
 |}
