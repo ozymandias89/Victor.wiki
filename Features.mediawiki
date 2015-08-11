@@ -35,7 +35,9 @@ Fasta output show mobility data using different metrics. You can see the specifi
 # Nine line show mobility from secondary structure ''(track 4)''
 
 '''Pdb output:'''
+
 The pdb file is a pdb file with save all models of the chain and the last column changed with standard deviation and average scaled distance * 100.
+
 
 '''Default parameters'''
 Metrics have thresholds to decide if a residue is mobility or not
