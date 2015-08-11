@@ -3,6 +3,9 @@ The Mobi library is about [http://bioinformatics.oxfordjournals.org/content/26/2
 
 The software calculate with different metrics the residues mobility of the protein.
 
+=== Output: ===
+Output is two file, the first will be fasta file with different mobility metrics, the second will be pdb file with save models and the last column changed with standard deviation and average scaled distance * 100.
+
 === The metrics are: ===
 * ''Everage scale distance''
 * ''Standard deviation''
@@ -13,6 +16,10 @@ The software calculate with different metrics the residues mobility of the prote
 * ''Various logic mask (see [http://protein.bio.unipd.it/mobi/help_pages/methods.html specifications])''
 
 The first three metrics are calculated on the TmScore metrics, the second three respectively on angle phi, psi and secondary structure.
+
+''What is TmScore?''
+TmScore is a metrics of distance between two alfa carbons. This metrics is calculate between two models
+of the same protein structure. Then thes values are used to estimate the residues mobility.
 
 '''Default parameters'''
 Metrics have thresholds to decide if a residue is mobility or not.
