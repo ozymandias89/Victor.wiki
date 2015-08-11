@@ -5,14 +5,17 @@ Mobi is a folder that contains three subfolders:
 * APPS: contains file mobi.cc that contain main function
 * Sources: contains Mobi classes and functions
 * Tests: contains Mobi Tests classes
-* Data: contains the output file and/or temporary file
+* Data: contains the output file and/or temporary file and '''exe of TMscore'''
 
-The folders conteins makefile that builds the class within. The makefiles are linked to Victor's global makefiles. After compiling project the exeguible file are located in "/Victor/bin/" with mobi's name.
+==First step==
+First of all you can clone this repository and follow this guide [http://protein.bio.unipd.it/victor/index.php/Installation] naturally you must use this repository and not the original repository. 
+Each of these folders contains a makefile that builds the classes within.  The makefiles are linked to Victor's global makefiles. After compiling project the exeguible file are located in "/Victor/bin/" with mobi's name.
 
 == Run Mobi ==
 === Input: ===
-Software Mobi load file pdb with many models of the same protein. The pdb file must be created with NMR technology.
+Software Mobi load file pdb with many models of the same protein. The pdb file must be created with NMR technology. The user can choose chain to load (if exist), default chain is the first chain.
 The software can load the pdb file in its entirety (all models of protein), or in any models.
+
 === Output === 
 The output file will locate in directory /Victor/Mobi/data. 
 '''Remind''' that the output file must be deleted if you want rerun the program, 
@@ -67,3 +70,33 @@ Requirement: NMR pdb file.
 | none
 | help
 |}
+
+==Exemple==
+'''Run Mobi with:'''
+*First chain
+*All models  
+*Default threesold parameters
+*Default outputname
+*No verbose
+
+'' ./Mobi path/1AB2_input.pdb''
+
+==Exemple==
+'''Run Mobi with:'''
+*First chain
+*Only any models 
+*Default threesold parameters
+*Outputname Pippo
+*No verbose
+
+'' ./Mobi path/1AB2_input.pdb -o Pippo -m''
+
+==Exemple==
+'''Run Mobi with:'''
+*Second chain
+*Only any models 
+*Custom threesold parameters
+*Outputname Pippo
+*Verbose
+
+'' ./Mobi path/1AB2_input.pdb -o Pippo -c B -s 1.3 -d 1.0 -y 21 -x 23 -m -v''
