@@ -7,9 +7,9 @@ The software calculate with different metrics the residues mobility of the prote
 Output is two file, the first will be fasta file with different mobility metrics, the second will be pdb file with save models and the last column changed with standard deviation and average scaled distance * 100.
 
 === The metrics are: ===
-* ''Everage scale distance''
-* ''Standard deviation''
 * ''Scale distance ''
+* ''Standard deviation of scale distance''
+* ''Everage scale distance''
 * ''The evaluation of angle phi''
 * ''The evaluation of angle psi ''
 * ''The DSSP secondary structure''
@@ -21,8 +21,13 @@ The first three metrics are calculated on the TmScore metrics, the second three 
 TmScore is a metrics of distance between two alfa carbons. This metrics is calculate between two models
 of the same protein structure. Then thes values are used to estimate the residues mobility.
 
+'''Fasta output:'''
+Fasta output show mobility data using different metrics.
+First line is aminoacid sequence
+
+
 '''Default parameters'''
-Metrics have thresholds to decide if a residue is mobility or not.
+-Metrics have thresholds to decide if a residue is mobility or not.
 
 Default paremeters is respectively (for mobility):
 * ''everage scale distance  < 0.85 ''
