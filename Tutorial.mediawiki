@@ -2,35 +2,36 @@
 Mobi is part of Victor Library so you need the respective libraries, especially the folder Biopool in Victor library.
 
 Mobi is a folder that contains three subfolders:
-* APPS: contains file mobi.cc that contain main function
+* APPS: contains file mobi.cc that contains main function
 * Sources: contains Mobi classes and functions
 * Tests: contains Mobi Tests classes
 * Data: contains the output file and/or temporary file and '''exe of TMscore'''
 
 ==First step==
 First of all you can clone this repository and follow this guide [http://protein.bio.unipd.it/victor/index.php/Installation] naturally you must use this repository and not the original repository. 
-Each of these folders contains a makefile that builds the classes within.  The makefiles are linked to Victor's global makefiles. After compiling project the exeguible file are located in "/Victor/bin/" with mobi's name.
+Each of these folders contains a Makefile that builds the classes within.  The Makefiles are linked to Victor's global Makefiles. After compiling project the executable file are located in "/Victor/bin/" with mobi's name.
 
 == Run Mobi ==
 === Input: ===
-Software Mobi load file pdb with many models of the same protein. The pdb file must be created with NMR technology. The user can choose chain to load (if exist), default chain is the first chain.
-The software can load the pdb file in its entirety (all models of protein), or in any models.
+Mobi software load a pdb file with many models of the same protein. Pdb file must be created with NMR technology. The user can choose chain to load (if it exist), default chain is the first chain.
+The software can load the pdb file entirely (all models of protein), or just partly (only selected models).
 
 === Output === 
-The output file will locate in directory /Victor/Mobi/data. 
+Output file will locate in directory /Victor/Mobi/data. 
 '''Remind''' that the output file must be deleted if you want rerun the program, 
 if this were not the case, the output file could be added in append to the file.
-The output will be 2 file, the first will be a fasta file with different metrics to estimate the mobility,
-the second will be a pdb file with save model and the last columns changed whith standard deviation misure and the average scaled distance * 100.
+The output will consist of two file, the first will be a fasta file with different metrics to estimate the mobility,
+the second will be a pdb file with save model and the last columns changed with standard deviation measure and the average scaled distance x 100.
 
 
 === Usage ===
 '''For execute Mobi launch with no option or with option -h.''' 
-A help menù will appear that show how to use the program. 
+'''Warning''' if you have problem with access to the file make sure you're inside folder /Victor/bin. 
+A help menu will appear that show how to use the program.
 
 Requirement: NMR pdb file.
 
-'''Execution: ./mobi pathpdbfile (opzion addition)'''
+'''Execution: ./mobi pathpdbfile (option in addition)'''
 
 ''Option:''
 {| border="1" cellpadding="20" cellspacing="0"
@@ -71,32 +72,32 @@ Requirement: NMR pdb file.
 | help
 |}
 
-==Exemple==
+==Example==
 '''Run Mobi with:'''
 *First chain
 *All models  
-*Default threesold parameters
-*Default outputname
+*Default threshold parameters
+*Default output name
 *No verbose
 
 '' ./Mobi path/1AB2_input.pdb''
 
-==Exemple==
+==Example==
 '''Run Mobi with:'''
 *First chain
 *Only any models 
-*Default threesold parameters
-*Outputname Pippo
+*Default threshold parameters
+*Output name Pippo
 *No verbose
 
 '' ./Mobi path/1AB2_input.pdb -o Pippo -m''
 
-==Exemple==
+==Example==
 '''Run Mobi with:'''
 *Second chain
 *Only any models 
-*Custom threesold parameters
-*Outputname Pippo
+*Custom threshold parameters
+*Output name Pippo
 *Verbose
 
 '' ./Mobi path/1AB2_input.pdb -o Pippo -c B -s 1.3 -d 1.0 -y 21 -x 23 -m -v''
