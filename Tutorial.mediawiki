@@ -47,6 +47,10 @@ Requirement: NMR pdb file.
 | none
 | set verbose of all object
 |-
+| -c
+| char
+| set chain of protein to read (default is first chain)
+|-
 | -m
 | integer
 | to load a restricted numbers of models and not all present models in the file
