@@ -4,7 +4,7 @@ The Mobi library is about [http://bioinformatics.oxfordjournals.org/content/26/2
 The software calculate with different metrics the residues mobility of the protein.
 
 === Output: ===
-Output is two file, the first will be fasta file with different mobility metrics, the second will be pdb file with save models and the last column changed with standard deviation and average scaled distance * 100.
+Output is two files, the first will be a fasta file with different mobility metrics, the second will be a pdb file with save models and the last column changed with standard deviation and average scaled distance * 100.
 
 === The metrics are: ===
 * ''Scale distance ''
