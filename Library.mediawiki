@@ -1,3 +1,0 @@
-= Essential Structure Library of Mobi =
-== E ==
-[[Phyltree2.png|right|thumb|upright=0.5|alt=Phylogenetic tree overview|Overview of the phylogenetic tree building process.]]
