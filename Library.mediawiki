@@ -28,7 +28,34 @@ string outputfile = "path_of_output";
 prot.save(outputFile);
 
 == TmScore ==
-TMScore is class that provides TMscore superimposition functionality. Mobi allows the user to use an external TMscore binary, it is however required that the binary usage and output is compliant to official TMscore program, this code allows to calculate the rototranslated models. If you want an exactly use of all funtionality you can see from line 202 to line 219 of Mobi's [https://github.com/ozymandias89/Victor/blob/master/Mobi/APPS/mobi.cc main] file.
+TMScore is class that provides TMscore superimposition functionality. Mobi allows the user to use an external TMscore binary, it is however required that the binary usage and output is compliant to official TMscore program, this code allows to calculate the rototranslated models. If you want an exactly use of all functionality you can see from line 202 to line 219 of Mobi's [https://github.com/ozymandias89/Victor/blob/master/Mobi/APPS/mobi.cc main] file.
+
+== StandardDeviation ==
+StandardDeviation class is most powerful class that allow to calculate many metrics:
+* Average distance
+* Standard deviation
+* Standard deviation by angle_PHI
+* Standard deviation by angle_PSI
+
+and return a vector of double within the metrics calculated on models pre-loaded in ProteinModels class.
+
+=== Easy use ===
+//prot is ProteinModels object just created, true is bool for verbosity
+
+StandardDeviation std(prot, true);
+
+
+vector<double> aver;
+aver = std.get_everage_distance();
+
+vector<double> SD;
+SD = std.get_standard_deviation();
+
+vector<double> ANGLE_PHI;
+ANGLE_PHI = std.get_StandarDev_angle_PHI();
+
+vector<double> ANGLE_PSI;
+ANGLE_PSI = std.get_StandarDev_angle_PSI();
 
 
 
