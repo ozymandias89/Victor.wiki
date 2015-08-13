@@ -18,8 +18,8 @@ Output is two files, the first will be a fasta file with different mobility metr
 The first three metrics are calculated on the TmScore metrics, the second three respectively on angle phi, psi and secondary structure.
 
 ''What is TmScore?''
-TmScore is a metrics of distance between two alfa carbons. This metrics is calculate between two models
-of the same protein structure. Then thes values are used to estimate the residues mobility.
+TmScore is a metrics of distance between the same alfa carbons, it's calculate between two different models
+of the same protein structure. Then these values are used to estimate the residues mobility.
 
 '''Fasta output:'''
 Fasta output show mobility data using different metrics. You can see the specific is in [http://protein.bio.unipd.it/mobi/help_pages/methods.html specific of mobi]
