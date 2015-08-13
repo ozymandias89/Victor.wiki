@@ -22,28 +22,28 @@ TmScore is a metrics of distance between the same alfa carbons, it's calculate b
 of the same protein structure. Then these values are used to estimate the residues mobility.
 
 '''Fasta output:'''
-Fasta output show mobility data using different metrics. You can see the specific is in [http://protein.bio.unipd.it/mobi/help_pages/methods.html specific of mobi]
+Fasta output shows mobility data using different metrics. You can see the specifications in [http://protein.bio.unipd.it/mobi/help_pages/methods.html specific of mobi]
 
-# First line is aminoacid sequence
+# First line is amino acid sequence
 # Second line show mobility from average scaled distance ''(track#0)''
 # Third line show mobility from average scaled distance filtered with secondary structure ''(track#0)''
 # Fourth line show mobility from average scale distance filtered with PHI PSI StdD 0 ''(track#0)''
 # Fifth line show mobility from standard deviation distance ''(track 1)''
-# Sisth line show mobility from standard deviation distance with mask ''(track 1)''
+# Sixth line show mobility from standard deviation distance with mask ''(track 1)''
 # Seventh line show mobility from Phi angle ''(track 2)''
-# Octave line show mobility from Psi angle ''(track 3)''
-# Nine line show mobility from secondary structure ''(track 4)''
+# Eighth line show mobility from Psi angle ''(track 3)''
+# Ninth line show mobility from secondary structure ''(track 4)''
 
 '''Pdb output:'''
 
-The pdb file is a pdb file with save all models of the chain and the last column changed with standard deviation and average scaled distance * 100.
+Pdb file save all models of the chain and the last columns changed with standard deviation and average scaled distance x 100.
 
 
 '''Default parameters'''
 Metrics have thresholds to decide if a residue is mobility or not
 
-Default paremeters is respectively (for mobility):
-* ''everage scale distance  < 0.85 ''
+Default parameters is respectively (for mobility):
+* ''average scale distance  < 0.85 ''
 * ''standard deviation  > 0.09 ''
 * '' angle > 20°'' 
 
