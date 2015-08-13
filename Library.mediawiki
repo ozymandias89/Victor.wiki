@@ -28,7 +28,7 @@ string outputfile = "path_of_output";
 prot.save(outputFile);
 
 == TmScore ==
-TMScore is class that provides TMscore superimposition functionality. Mobi allows the user to use an external TMscore binary, it is however required that the binary usage and output is compliant to official TMscore program, this code allows to calculate the rototranslated models. If you want an exactly use of all funtionality you can see from line 202 to line 219 of Mobi's main file [https://github.com/ozymandias89/Victor/blob/master/Mobi/APPS/mobi.cc main]
+TMScore is class that provides TMscore superimposition functionality. Mobi allows the user to use an external TMscore binary, it is however required that the binary usage and output is compliant to official TMscore program, this code allows to calculate the rototranslated models. If you want an exactly use of all funtionality you can see from line 202 to line 219 of Mobi's [https://github.com/ozymandias89/Victor/blob/master/Mobi/APPS/mobi.cc main] file.
 
 
 
