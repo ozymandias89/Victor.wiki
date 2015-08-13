@@ -4,5 +4,7 @@ Proteins are represented by ProteinModels class. ProteinModels extends Protein c
 
 === Easy use ===
 PdbLoader pl(inFile);
+
 ProteinModels prot;
+
 prot.load(pl);
