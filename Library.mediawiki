@@ -38,6 +38,7 @@ StandardDeviation class is most powerful class that allow to calculate many metr
 * Standard deviation by angle_PSI
 
 and return a vector of double within the metrics calculated on models pre-loaded in ProteinModels class.
+''Warning'' you can take average distance and standard deviation only after use TmScore class because you must have rototranslated model just loaded in ProteinModels object.
 
 === Easy use ===
 //prot is ProteinModels object just created, true is bool for verbosity
@@ -58,4 +59,20 @@ vector<double> ANGLE_PSI;
 ANGLE_PSI = std.get_StandarDev_angle_PSI();
 
 
+== Secondary Structure ==
+Secondary Structure is a class allows to take secondary structure data from models and evaluate the residue mobility from this.
 
+=== Easy use ===
+//prot is ProteinModels object just created, true is bool for verbosity
+SecondaryStructure sstr(prot, true);
+//sec_structure[i][j] where "i" is amino acid and [j] is model, char inside is the secondary structure
+// of  a particular amino acid of a particular model.
+vector< vector<char> > sec_Structures;
+sec_Structures = sstr.getSecStructFromModels();
+
+//this vector contain the estimate mobility from models
+vector<char> MOB;
+MOB = sstr.getMobilitySecondaryStructure();
+
+== MobiSaver ==
+MobiSaver extends Saver class adding new features for save mobility in output file.
