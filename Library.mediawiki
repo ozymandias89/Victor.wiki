@@ -27,6 +27,7 @@ After the models have been loaded, you can easy access to them with vector origi
 If you want, after the loaded, the class saves in output files each model with this command:
 
 ''string outputfile = "path_of_output";''
+
 ''prot.save(outputFile);''
 
 == TmScore ==
@@ -49,15 +50,22 @@ and return a vector of double within the metrics calculated on models pre-loaded
 
 
 ''vector<double> aver;''
+
 ''aver = std.get_everage_distance();''
 
+
 ''vector<double> SD;''
+
 ''SD = std.get_standard_deviation();''
 
+
 ''vector<double> ANGLE_PHI;''
+
 ''ANGLE_PHI = std.get_StandarDev_angle_PHI();''
 
+
 ''vector<double> ANGLE_PSI;''
+
 ''ANGLE_PSI = std.get_StandarDev_angle_PSI();''
 
 
@@ -66,14 +74,21 @@ Secondary Structure is a class allows to take secondary structure data from mode
 
 === Easy use ===
 //prot is ProteinModels object just created, true is bool for verbosity
+
 ''SecondaryStructure sstr(prot, true);''
+
 //sec_structure[i][j] where "i" is amino acid and [j] is model, char inside is the secondary structure
+
 // of  a particular amino acid of a particular model.
+
 ''vector< vector<char> > sec_Structures;''
+
 ''sec_Structures = sstr.getSecStructFromModels();''
 
 //this vector contain the estimate mobility from models
+
 ''vector<char> MOB;''
+
 ''MOB = sstr.getMobilitySecondaryStructure();''
 
 == MobiSaver ==
