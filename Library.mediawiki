@@ -25,10 +25,10 @@ These instructions will load all the models by the input Pdb file with a single 
 After the models have been loaded, you can easy access to them with vector original_models.
 
 If you want, after the loaded, the class saves in output files each model with this command:
-
 ''string outputfile = "path_of_output";''
 
 ''prot.save(outputFile);''
+
 
 == TmScore ==
 TMScore is class that provides TMscore superimposition functionality. Mobi allows the user to use an external TMscore binary, it is however required that the binary usage and output is compliant to official TMscore program, this code allows to calculate the rototranslated models. If you want an exactly use of all functionality you can see from line 202 to line 219 of Mobi's [https://github.com/ozymandias89/Victor/blob/master/Mobi/APPS/mobi.cc main] file.
@@ -47,7 +47,7 @@ and return a vector of double within the metrics calculated on models pre-loaded
 //prot is ProteinModels object just created, true is bool for verbosity
 ''StandardDeviation std(prot, true);''
 
-''vector<double> aver;''
+''vector <double> aver;''
 
 ''aver = std.get_everage_distance();''
 
