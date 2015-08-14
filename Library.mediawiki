@@ -48,15 +48,19 @@ and return a vector of double within the metrics calculated on models pre-loaded
 ''StandardDeviation std(prot, true);''
 
 ''vector<double> aver;''
+
 ''aver = std.get_everage_distance();''
 
 ''vector<double> SD;''
+
 ''SD = std.get_standard_deviation();''
 
 ''vector<double> ANGLE_PHI;''
+
 ''ANGLE_PHI = std.get_StandarDev_angle_PHI();''
 
 ''vector<double> ANGLE_PSI;''
+
 ''ANGLE_PSI = std.get_StandarDev_angle_PSI();''
 
 
