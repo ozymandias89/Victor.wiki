@@ -45,7 +45,6 @@ and return a vector of double within the metrics calculated on models pre-loaded
 
 === Easy use ===
 //prot is ProteinModels object just created, true is bool for verbosity
-
 ''StandardDeviation std(prot, true);''
 
 
@@ -53,16 +52,13 @@ and return a vector of double within the metrics calculated on models pre-loaded
 
 ''aver = std.get_everage_distance();''
 
-
 ''vector<double> SD;''
 
 ''SD = std.get_standard_deviation();''
 
-
 ''vector<double> ANGLE_PHI;''
 
 ''ANGLE_PHI = std.get_StandarDev_angle_PHI();''
-
 
 ''vector<double> ANGLE_PSI;''
 
@@ -74,11 +70,9 @@ Secondary Structure is a class allows to take secondary structure data from mode
 
 === Easy use ===
 //prot is ProteinModels object just created, true is bool for verbosity
-
 ''SecondaryStructure sstr(prot, true);''
 
 //sec_structure[i][j] where "i" is amino acid and [j] is model, char inside is the secondary structure
-
 // of  a particular amino acid of a particular model.
 
 ''vector< vector<char> > sec_Structures;''
@@ -86,7 +80,6 @@ Secondary Structure is a class allows to take secondary structure data from mode
 ''sec_Structures = sstr.getSecStructFromModels();''
 
 //this vector contain the estimate mobility from models
-
 ''vector<char> MOB;''
 
 ''MOB = sstr.getMobilitySecondaryStructure();''
