@@ -1,7 +1,7 @@
 == Mobi library ==
 The Mobi library is about [http://bioinformatics.oxfordjournals.org/content/26/22/2916.long mobility in NMR]. For an overview and explanation of Mobi classes, please refer to the [http://protein.bio.unipd.it/victor_doxygen/index.html Doxygen documentation]. 
 
-The software calculate with different metrics the residues mobility of the protein.
+The software calculates with different metrics, the residuals mobility of the protein.
 
 === Output: ===
 Output is two files, the first will be a fasta file with different mobility metrics, the second will be a pdb file with save models and the last column changed with standard deviation and average scaled distance x 100.
@@ -9,42 +9,42 @@ Output is two files, the first will be a fasta file with different mobility metr
 === The metrics are: ===
 * ''Scale distance ''
 * ''Standard deviation of scale distance''
-* ''Everage scale distance''
+* ''Average scale distance''
 * ''The evaluation of angle phi''
 * ''The evaluation of angle psi ''
 * ''The DSSP secondary structure''
-* ''Various logic mask (see [http://protein.bio.unipd.it/mobi/help_pages/methods.html specifications])''
+* ''Various logic masks (see [http://protein.bio.unipd.it/mobi/help_pages/methods.html specifications])''
 
 The first three metrics are calculated on the TmScore metrics, the second three respectively on angle phi, psi and secondary structure.
 
 ''What is TmScore?''
-TmScore is a metrics of distance between the same alfa carbons, it's calculate between two different models
-of the same protein structure. Then these values are used to estimate the residues mobility.
+TmScore is a metrics of distance between the same alfa carbons, it's calculated between two different models
+of the same protein structure. Then these values are used to estimate the residuals mobility.
 
 '''Fasta output:'''
 Fasta output shows mobility data using different metrics. You can see the specifications in [http://protein.bio.unipd.it/mobi/help_pages/methods.html specific of mobi]
 
 # First line is amino acid sequence
-# Second line show mobility from average scaled distance ''(track#0)''
-# Third line show mobility from average scaled distance filtered with secondary structure ''(track#0)''
-# Fourth line show mobility from average scale distance filtered with PHI PSI StdD 0 ''(track#0)''
-# Fifth line show mobility from standard deviation distance ''(track 1)''
-# Sixth line show mobility from standard deviation distance with mask ''(track 1)''
-# Seventh line show mobility from Phi angle ''(track 2)''
-# Eighth line show mobility from Psi angle ''(track 3)''
-# Ninth line show mobility from secondary structure ''(track 4)''
+# Second line shows mobility from average scaled distance ''(track#0)''
+# Third line shows mobility from average scaled distance filtered with secondary structure ''(track#0)''
+# Fourth line shows mobility from average scale distance filtered with PHI PSI StdD 0 ''(track#0)''
+# Fifth line shows mobility from standard deviation distance ''(track 1)''
+# Sixth line shows mobility from standard deviation distance with mask ''(track 1)''
+# Seventh line shows mobility from Phi angle ''(track 2)''
+# Eighth line shows mobility from Psi angle ''(track 3)''
+# Ninth line shows mobility from secondary structure ''(track 4)''
 
 '''Pdb output:'''
 
-Pdb file save all models of the chain and the last columns changed with standard deviation and average scaled distance x 100.
+Pdb file saves all models of the chain and the last columns changed with standard deviation and average scaled distance x 100.
 
 
 '''Default parameters'''
 Metrics have thresholds to decide if a residue is mobility or not
 
-Default parameters is respectively (for mobility):
+Default parameters are respectively (for mobility):
 * ''average scale distance  < 0.85 ''
 * ''standard deviation  > 0.09 ''
 * '' angle > 20°'' 
 
-For use the library see the [[Tutorial]]
+For the use of the library see the [[Tutorial]]
