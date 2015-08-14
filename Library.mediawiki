@@ -4,7 +4,7 @@ For an overview and explanation of Mobi classes, please refer to the [http://pro
 
 Proteins are represented by ProteinModels class. ProteinModels extend Protein class adding new features for an easier model loading. As for Protein class, a ProteinModels can be loaded from a pdb file but the difference between Protein class and Protein Models is that the latter ones load all models or part of them. This class loads also rototranslated models, amino acid sequence from the pdb file, save on files loaded models and save models rototranslated. 
 
-[[InheritanceProteinModels.png|right|thumb|upright=0.5|alt=brief description|brief description]]
+[http://imageshack.com/a/img538/6848/cbOm7h.png InheritanceProteinModels]
 
 === Easy use ===
 ''PdbLoader pl(inFile);''
@@ -91,7 +91,7 @@ Secondary Structure is a class which allows to take secondary structure data fro
 MobiSaver extends Saver class adding new features for save mobility in output file. MobiSaver extends PdbSaver class adding new features for an easier mobility saver. 
 
 
-[[InheritansSaver.png|right|thumb|upright=0.5|alt=brief description|brief description]]
+[http://imageshack.com/a/img537/3540/7wErgk.png InheritansSaver]
 
 This class allows to estimate mobility and save it in output file from vector metrics like:
 * Average scaled distance
