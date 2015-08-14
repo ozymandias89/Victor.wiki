@@ -1,6 +1,6 @@
 = Essential Structure Library of Mobi = 
 ==  ProteinModels ==
-Proteins are represented by ProteinModels class. ProteinModels extends Protein class adding new features for an easier model loading. As for Protein class, a ProteinModels can be loaded from a pdb file but the difference is that ProteinModels load all models or part of them. This class load also rototranslated models, amino acid sequence from the pdb file, save on files loaded models and save models rototranslated. 
+Proteins are represented by ProteinModels class. ProteinModels extend Protein class adding new features for an easier model loading. As for Protein class, a ProteinModels can be loaded from a pdb file but the difference between Protein class and Protein Models is that the latter ones load all models or part of them. This class loads also rototranslated models, amino acid sequence from the pdb file, save on files loaded models and save models rototranslated. 
 
 [[InheritanceProteinModels.png|right|thumb|upright=0.5|alt=brief description|brief description]]
 
@@ -22,26 +22,26 @@ These instructions will load all the models by the input Pdb file with a single 
 ''prot.loadSameModels(pl);''
 
 
-After the models have been loaded, you can easy access to them with vector original_models.
+After the models have been loaded, you can easily access to them with vector original_models.
 
-If you want, after the loaded, the class saves in output files each model with this command:
+If you want, after the loading, the class saves in output files each model with this command:
 ''string outputfile = "path_of_output";''
 
 ''prot.save(outputFile);''
 
 
 == TmScore ==
-TMScore is class that provides TMscore superimposition functionality. Mobi allows the user to use an external TMscore binary, it is however required that the binary usage and output is compliant to official TMscore program, this code allows to calculate the rototranslated models. If you want an exactly use of all functionality you can see from line 202 to line 219 of Mobi's [https://github.com/ozymandias89/Victor/blob/master/Mobi/APPS/mobi.cc main] file.
+TMScore is class that provides TMscore superimposition functionality. Mobi allows the user to use an external TMscore binary, it is however required that the binary usage and output is compliant to official TMscore program, this code allows to calculate the rototranslated models. If you want an exact use of all functionalities you can see from line 202 to line 219 of Mobi's [https://github.com/ozymandias89/Victor/blob/master/Mobi/APPS/mobi.cc main] file.
 
 == StandardDeviation ==
-StandardDeviation class is most powerful class that allow to calculate many metrics:
+StandardDeviation class is the most powerful one that allows to calculate many metrics:
 * Average distance
 * Standard deviation
 * Standard deviation by angle_PHI
 * Standard deviation by angle_PSI
 
-and return a vector of double within the metrics calculated on models pre-loaded in ProteinModels class.
-''Warning'' you can take average distance and standard deviation only after use TmScore class because you must have rototranslated model just loaded in ProteinModels object.
+and return a double  of vector within the metrics calculated on models pre-loaded in ProteinModels class.
+''Warning'': you can take average distance and standard deviation only after using TmScore class because you must have rototranslated model just loaded in ProteinModels object.
 
 === Easy use ===
 //prot is ProteinModels object just created, true is bool for verbosity
@@ -65,13 +65,13 @@ and return a vector of double within the metrics calculated on models pre-loaded
 
 
 == Secondary Structure ==
-Secondary Structure is a class allows to take secondary structure data from models and evaluate the residue mobility from this.
+Secondary Structure is a class which allows to take secondary structure data from models and evaluate the residue mobility from this.
 
 === Easy use ===
 //prot is ProteinModels object just created, true is bool for verbosity
 ''SecondaryStructure sstr(prot, true);''
 
-//sec_structure[i][j] where "i" is amino acid and [j] is model, char inside is the secondary structure
+//sec_structure[i][j] where "i" is amino acid and [j] is model, chart inside is the secondary structure
 
 // of  a particular amino acid of a particular model.
 
@@ -79,7 +79,7 @@ Secondary Structure is a class allows to take secondary structure data from mode
 
 ''sec_Structures = sstr.getSecStructFromModels();''
 
-//this vector contain the estimate mobility from models
+//this vector contains the estimate mobility from models
 
 ''vector<char> MOB;''
 
@@ -98,19 +98,19 @@ This class allows to estimate mobility and save it in output file from vector me
 * Secondary structure
 
 
-MobiSaver calculate also mobility like (see [http://protein.bio.unipd.it/mobi/help_pages/methods.html specific] for more information about):
+MobiSaver calculates also mobility like (see [http://protein.bio.unipd.it/mobi/help_pages/methods.html specific] for more information about):
 * Average scaled distance filtered by Secondary structure
 * Average scaled distance filtered by angle phi/psi and standard deviation
 * Standard deviation with logic mask
 
 === Easy use ===
-//some easy exemple
+//some easy examples
 
-//prot is ProteinModels object just created, outputFile is string path to file fasta, ofstream is ofstream object to pdb file output
+//prot is ProteinModels object just created, outputFile is a string path to file fasta, ofstream is ofstream object to pdb file output
 
 MobiSaver* saver = new MobiSaver(prot, outputFile, ofstream);
 
-//param is vector earlier calculated.
+//param is a vector earlier calculated.
 saver->mob_eveScalD(everageDistance);
 
 saver->mob_aPHI(angle_PHI);
@@ -119,7 +119,7 @@ saver->eveScalD_filteredByPHI_PSI_standD(everageDistance, angle_PHI, angle_PSI,S
 
 //and so on....
 
-Output file is file fasta, each method add in  append to the file the information from mobility that do you want save. In this way you can create custom output. If you have all vectors metrics and you want save all with a single command you can use this:
+Output file is file fasta, each method add in  append to the file the information from mobility that you want to save. In this way you can create custom output. If you have all vectors metrics and you want save all with a single command you can use this:
 
 saver->allMobility(aver_scaled_distance, Standard_deviation, ANGLE_PHI, ANGLE_PSI, SecondaryStructure_mobiliy);
 
