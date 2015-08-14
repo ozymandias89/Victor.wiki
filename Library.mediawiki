@@ -1,5 +1,7 @@
 = Essential Structure Library of Mobi = 
 ==  ProteinModels ==
+For an overview and explanation of Mobi classes, please refer to the [http://protein.bio.unipd.it/victor_doxygen/index.html Doxygen documentation]. 
+
 Proteins are represented by ProteinModels class. ProteinModels extend Protein class adding new features for an easier model loading. As for Protein class, a ProteinModels can be loaded from a pdb file but the difference between Protein class and Protein Models is that the latter ones load all models or part of them. This class loads also rototranslated models, amino acid sequence from the pdb file, save on files loaded models and save models rototranslated. 
 
 [[InheritanceProteinModels.png|right|thumb|upright=0.5|alt=brief description|brief description]]
