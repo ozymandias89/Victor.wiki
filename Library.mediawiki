@@ -72,13 +72,17 @@ Secondary Structure is a class allows to take secondary structure data from mode
 ''SecondaryStructure sstr(prot, true);''
 
 //sec_structure[i][j] where "i" is amino acid and [j] is model, char inside is the secondary structure
+
 // of  a particular amino acid of a particular model.
 
 ''vector< vector<char> > sec_Structures;''
+
 ''sec_Structures = sstr.getSecStructFromModels();''
 
 //this vector contain the estimate mobility from models
+
 ''vector<char> MOB;''
+
 ''MOB = sstr.getMobilitySecondaryStructure();''
 
 == MobiSaver ==
